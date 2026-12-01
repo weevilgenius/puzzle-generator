@@ -8,6 +8,7 @@ peerDependencyRules:
     # suppress peer warnings from lit about @types/node
     "@lit-labs/ssr>@types/node": ">=20"
 lockfile:
+  format: v13
   includeResolutionSettings: true
 overrides:
   minimatch: ">=11.0.1"
