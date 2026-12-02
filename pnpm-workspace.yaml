@@ -1,6 +1,8 @@
 permissions:
-  esbuild:
-    build: true
+  unused: warn
+  rules:
+    esbuild:
+      build: true
 autoDedupe: true
 saveTypes: true
 peerDependencyRules:
@@ -11,7 +13,9 @@ lockfile:
   format: v13
   includeResolutionSettings: true
 overrides:
-  minimatch: ">=11.0.1"
+  unused: warn
+  rules:
+    minimatch: ">=11.0.1"
 skills:
   dirs:
     - .agents/skills
