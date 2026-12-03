@@ -300,8 +300,8 @@ snapshots:
 					"version": "6.3.0",
 				},
 				"globals": {
-					"specifier": "^17.14.0",
-					"version": "17.14.0",
+					"specifier": "^17.15.0",
+					"version": "17.15.0",
 				},
 				"happy-dom": {
 					"specifier": "^21.0.4",
@@ -2045,8 +2045,8 @@ snapshots:
 			},
 		},
 
-		"globals@17.14.0": {
-			"integrity": "sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==",
+		"globals@17.15.0": {
+			"integrity": "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==",
 			"engines": {"node": ">=18"},
 		},
 
