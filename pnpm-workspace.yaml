@@ -6,7 +6,7 @@ permissions:
 autoDedupe: true
 saveTypes: true
 lockfile:
-  format: v13
+  format: v9
   includeResolutionSettings: true
 overrides:
   unused: warn
