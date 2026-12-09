@@ -195,8 +195,8 @@ snapshots:
 		".": {
 			"dependencies": {
 				"@awesome.me/webawesome": {
-					"specifier": "^3.15.0",
-					"version": "3.15.0",
+					"specifier": "^3.16.0",
+					"version": "3.16.0",
 				},
 				"bezier-js": {
 					"specifier": "^6.1.4",
@@ -345,8 +345,8 @@ snapshots:
 	},
 
 	"packages": {
-		"@awesome.me/webawesome@3.15.0": {
-			"integrity": "sha512-r2RWOu/QAaTShbTy3QfpOw+j2Mc7z+iY/PA1rBbsmrWOm2DMv7K2wNYe4IXt6TgTswkrKuQM19RCGC5FJh7GFg==",
+		"@awesome.me/webawesome@3.16.0": {
+			"integrity": "sha512-zk++8FKJDY8mQ3VZ+ksa+GMOchkOxEEcoo255qRPY4nw3xt8Gz4GBXgHupsmJa/Ok4kYFbbVI0I5EJ+sTELbww==",
 			"engines": {"node": ">=14.17.0"},
 			"peerDependencies": {
 				"@floating-ui/utils": {
@@ -372,6 +372,7 @@ snapshots:
 				"@lit/react": "1.0.8",
 				"@shoelace-style/animations": "1.2.0",
 				"@shoelace-style/localize": "3.2.3",
+				"colorthief": "3.5.0",
 				"composed-offset-position": "0.0.6",
 				"lit": "3.3.3",
 				"marked": "11.2.0",
@@ -1562,6 +1563,17 @@ snapshots:
 				"string-width": "7.2.0",
 				"strip-ansi": "7.2.0",
 				"wrap-ansi": "9.0.2",
+			},
+		},
+
+		"colorthief@3.5.0": {
+			"integrity": "sha512-wV/6Rnkqdx07CAuv8O3WYKBU/j5QdSXbYUfGp26seMIqze5Q40C9ovBSZB9PeVV6XkGe3VWb4zUEtQCYzCfyEA==",
+			"hasBin": true,
+			"peerDependencies": {
+				"sharp": {
+					"specifier": ">=0.33.0",
+					"optional": true,
+				},
 			},
 		},
 
