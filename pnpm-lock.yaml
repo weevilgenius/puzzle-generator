@@ -475,7 +475,7 @@ snapshots:
 			"dependencies": {
 				"@eslint/object-schema": "3.0.5",
 				"debug": "4.4.3",
-				"minimatch": "11.0.10",
+				"minimatch": "11.0.12",
 			},
 		},
 
@@ -1154,7 +1154,7 @@ snapshots:
 				"@typescript-eslint/types": "8.75.0",
 				"@typescript-eslint/visitor-keys": "8.75.0",
 				"debug": "4.4.3",
-				"minimatch": "11.0.10",
+				"minimatch": "11.0.12",
 				"semver": "7.8.6",
 				"tinyglobby": "0.2.17",
 				"ts-api-utils": "2.5.0",
@@ -1379,7 +1379,7 @@ snapshots:
 				"magicast": "0.5.5",
 				"obug": "3.0.0",
 				"std-env": "4.3.0",
-				"tinyrainbow": "3.2.0",
+				"tinyrainbow": "3.2.1",
 			},
 		},
 
@@ -1506,8 +1506,8 @@ snapshots:
 			"integrity": "sha512-PA0FW9ZpcHbojUCMu28z9Vg/fNkwTj5YhusSAjHHDfHDGLxJ6YUKrAN2vk1fP2MMOxVw4Oko16FMlRGVBGqLKg==",
 		},
 
-		"brace-expansion@5.1.2": {
-			"integrity": "sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==",
+		"brace-expansion@5.1.4": {
+			"integrity": "sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==",
 			"engines": {"node": "20 || >=22"},
 			"dependencies": {
 				"balanced-match": "4.0.4",
@@ -1694,7 +1694,7 @@ snapshots:
 			"engines": {"node": ">=10.13.0"},
 			"dependencies": {
 				"graceful-fs": "4.2.12",
-				"tapable": "2.3.5",
+				"tapable": "2.3.6",
 			},
 		},
 
@@ -1802,7 +1802,7 @@ snapshots:
 				"imurmurhash": "0.1.4",
 				"is-glob": "4.0.3",
 				"json-stable-stringify-without-jsonify": "1.0.1",
-				"minimatch": "11.0.10",
+				"minimatch": "11.0.12",
 				"natural-compare": "1.4.0",
 				"optionator": "0.9.4",
 			},
@@ -2427,12 +2427,12 @@ snapshots:
 			},
 		},
 
-		"minimatch@11.0.10": {
-			"integrity": "sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==",
+		"minimatch@11.0.12": {
+			"integrity": "sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==",
 			"engines": {"node": "20 || >=22"},
 			"dependencies": {
 				"@isaacs/nonrecursive-glob-match": "1.1.0",
-				"brace-expansion": "5.1.2",
+				"brace-expansion": "5.1.4",
 			},
 		},
 
@@ -2737,7 +2737,7 @@ snapshots:
 				"@jridgewell/trace-mapping": "0.3.31",
 				"open": "11.0.4",
 				"picomatch": "4.0.7",
-				"yargs": "18.2.0",
+				"yargs": "18.2.1",
 			},
 		},
 
@@ -2844,8 +2844,8 @@ snapshots:
 			"integrity": "sha512-djbJ/vZKZO+gPoSDThGNpKDO+o+bAeA4XQKovvkNCqnIS2t+S4qnLAGQhyyrulhCFRl1WWzAp0wUDV8PpTVU3g==",
 		},
 
-		"tapable@2.3.5": {
-			"integrity": "sha512-d3v8XoKcB6f2Ez2phHYI8ywkzkSoApnmrgnEkd9JWSZAaWpUI9xWYJFpe1Qorw+iUCnPGAXSZzCQXxmsMib8IA==",
+		"tapable@2.3.6": {
+			"integrity": "sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==",
 			"engines": {"node": ">=6"},
 		},
 
@@ -2854,8 +2854,8 @@ snapshots:
 			"engines": {"node": ">=20.0.0"},
 		},
 
-		"tinyexec@1.4.0": {
-			"integrity": "sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==",
+		"tinyexec@1.5.1": {
+			"integrity": "sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==",
 			"engines": {"node": ">=18"},
 		},
 
@@ -2872,8 +2872,8 @@ snapshots:
 			"integrity": "sha512-gRa9gwYU3ECmQYv3lslts5hxuIa90veaEcxDYuu3QGOIAEM2mOZkVHp48ANJuu1CURtRdHKUBY5Lm1tHV+sD4g==",
 		},
 
-		"tinyrainbow@3.2.0": {
-			"integrity": "sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==",
+		"tinyrainbow@3.2.1": {
+			"integrity": "sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==",
 			"engines": {"node": ">=14.0.0"},
 		},
 
@@ -3130,7 +3130,7 @@ snapshots:
 				"picomatch": "4.0.7",
 				"std-env": "4.3.0",
 				"tinybench": "6.2.5",
-				"tinyexec": "1.4.0",
+				"tinyexec": "1.5.1",
 				"tinyglobby": "0.2.17",
 				"why-is-node-running": "3.2.1",
 			},
@@ -3210,8 +3210,8 @@ snapshots:
 			"engines": {"node": "^20.19.0 || ^22.12.0 || >=23"},
 		},
 
-		"yargs@18.2.0": {
-			"integrity": "sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==",
+		"yargs@18.2.1": {
+			"integrity": "sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==",
 			"engines": {"node": "^20.19.0 || ^22.12.0 || >=23"},
 			"dependencies": {
 				"cliui": "9.0.1",
