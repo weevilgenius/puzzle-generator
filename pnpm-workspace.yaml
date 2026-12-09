@@ -5,16 +5,13 @@ permissions:
       build: true
 autoDedupe: true
 saveTypes: true
-peerDependencyRules:
-  allowedVersions:
-    # suppress peer warnings from lit about @types/node
-    "@lit-labs/ssr>@types/node": ">=20"
 lockfile:
   format: v13
   includeResolutionSettings: true
 overrides:
   unused: warn
   rules:
+    "@lit-labs/ssr@4.1.0>@types/node:peer": ">=20.0.0 <25.0.0 || ^26.0.0"
     minimatch: ">=11.0.1"
 skills:
   dirs:
