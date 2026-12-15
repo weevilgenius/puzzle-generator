@@ -195,7 +195,7 @@ importers:
     dependencies:
       '@awesome.me/webawesome':
         specifier: ^3.16.0
-        version: 3.16.0(@floating-ui/utils@0.2.12)(@types/node@26.6.12)(@types/react@19.3.3)
+        version: 3.16.0(@floating-ui/utils@0.2.12)(@types/node@26.6.12)(@types/react@19.3.4)
       bezier-js:
         specifier: ^6.1.4
         version: 6.1.4
@@ -664,8 +664,8 @@ packages:
   '@types/poisson-disk-sampling@2.2.4':
     resolution: {integrity: sha512-S91hu3CW2P9Aib0uN0VO3VnL6BqlDFcmduHbcxW+I6/DwZjPkzgQM7zQaIscqxNg7aIm+QhXIFe4RSN2xFjL6g==}
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/svg-arc-to-cubic-bezier@3.2.3':
     resolution: {integrity: sha512-UNOnbTtl0nVTm8hwKaz5R5VZRvSulFMGojO5+Q7yucKxBoCaTtS4ibSQVRHo5VW5AaRo145U8p1Vfg5KrYe9Bg==}
@@ -1162,8 +1162,8 @@ packages:
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
 
-  fastq@1.20.3:
-    resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
+  fastq@1.20.4:
+    resolution: {integrity: sha512-DXbnWySn3mzP/SvO+hubRjbxbZceY0uO8HHbLhUTdLBzu1nUKaWUxLVnT+5jj8ehJ/SH/xpNKYFO4yE9YD5GSA==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -1925,7 +1925,7 @@ packages:
 
 snapshots:
 
-  '@awesome.me/webawesome@3.16.0(@floating-ui/utils@0.2.12)(@types/node@26.6.12)(@types/react@19.3.3)':
+  '@awesome.me/webawesome@3.16.0(@floating-ui/utils@0.2.12)(@types/node@26.6.12)(@types/react@19.3.4)':
     dependencies:
       '@ctrl/tinycolor': 4.1.0
       '@floating-ui/dom': 1.8.0
@@ -1933,7 +1933,7 @@ snapshots:
       '@lit-labs/ssr': 4.1.0(@types/node@26.6.12)
       '@lit-labs/ssr-client': 1.1.8
       '@lit/context': 1.1.6
-      '@lit/react': 1.0.8(@types/react@19.3.3)
+      '@lit/react': 1.0.8(@types/react@19.3.4)
       '@shoelace-style/animations': 1.2.0
       '@shoelace-style/localize': 3.2.3
       colorthief: 3.5.0
@@ -2094,9 +2094,9 @@ snapshots:
     dependencies:
       '@lit/reactive-element': 2.1.2
 
-  '@lit/react@1.0.8(@types/react@19.3.3)':
+  '@lit/react@1.0.8(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   '@lit/reactive-element@2.1.2':
     dependencies:
@@ -2112,7 +2112,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.20.3
+      fastq: 1.20.4
 
   '@oxc-project/types@0.161.0': {}
 
@@ -2245,7 +2245,7 @@ snapshots:
 
   '@types/poisson-disk-sampling@2.2.4': {}
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.4
 
@@ -2686,7 +2686,7 @@ snapshots:
 
   fast-levenshtein@2.0.6: {}
 
-  fastq@1.20.3:
+  fastq@1.20.4:
     dependencies:
       reusify: 1.1.0
 
