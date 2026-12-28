@@ -31,7 +31,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
-    "@stylistic/eslint-plugin": "^6.1.0",
+    "@stylistic/eslint-plugin": "^6.1.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/user-event": "^14.6.15",
     "@tsconfig/recommended": "^1.0.14",
